@@ -1,0 +1,19 @@
+{
+  "stocks": 231,
+  "sessions": 243,
+  "opportunities": 20082,
+  "train": 9746,
+  "validation": 3643,
+  "test": 6693,
+  "choice": "Ridge",
+  "first": "2026-09-01",
+  "last": "2026-12-29",
+  "screened": 500,
+  "short_proxy": 105,
+  "long_auc": 0.5140901857616658,
+  "short_auc": 0.5141239956499194,
+  "max_forecast_bp": 10.343844958996144,
+  "test_slots": 560,
+  "five_min_bars": 217526,
+  "regular_days_screened": 243
+}

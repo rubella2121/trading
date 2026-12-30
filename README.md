@@ -1,4 +1,8 @@
-# Paper Lab · India-listed ETF research
+# Paper Lab · India
+
+**Version 3** · [NSE intraday simulator](v3/README.md) · [Interactive scorecard](v3/research/report.html) · [Test results](v3/research/test.csv)
+
+## India-listed ETF research
 
 **Version 2** · [Risk model and comparisons](V2.md) · [Updated scorecard](research/v2/report.html) · [All cost scenarios](research/v2/comparison.csv)
 

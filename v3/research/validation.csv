@@ -1,0 +1,4 @@
+model,slip_bp,long_only,sessions,trades,longs,shorts,skipped_days,gross,cost,net,end,max_drawdown_pct,worst_day,best_day,up100,down100,wins,breaches,score
+Ridge,5.0,False,44,0,0,0,44,0,0,0.0,5000.0,0.0,0.0,0.0,0,0,0,0,0.0
+LightGBM,5.0,False,44,0,0,0,44,0,0,0.0,5000.0,0.0,0.0,0.0,0,0,0,0,0.0
+Average,5.0,False,44,0,0,0,44,0,0,0.0,5000.0,0.0,0.0,0.0,0,0,0,0,0.0
