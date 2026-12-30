@@ -1,5 +1,9 @@
 # Paper Lab · India-listed ETF research
 
+**Version 2** · [Risk model and comparisons](V2.md) · [Updated scorecard](research/v2/report.html) · [All cost scenarios](research/v2/comparison.csv)
+
+The original experiment below remains available as the baseline. For a fresh reproduction, run the V1 steps through report generation, then the V2 steps before running all tests.
+
 A weekly, long-only simulator for a ₹5,000 virtual account. It compares 14 ETFs across Indian equities, Nasdaq-100, Hang Seng, gold and silver. All transactions are simulated in INR. There are no brokerage credentials, order APIs or live trading modes.
 
 **Conclusion** — the strategy did not produce dependable income. The automatic selector gained ₹4,675 across 1,238 sessions. One silver position earned ₹4,526. Excluding silver and rerunning the entire selector reduced the net gain to ₹792. Results depend heavily on execution costs, the chosen universe and a short period of extreme returns.
@@ -34,7 +38,7 @@ python models.py
 python replay.py
 python audit.py
 python report.py
-python -m unittest -v
+python -m unittest -v test_lab
 ```
 
 Open `research/report.html` locally to switch between the two cost cases. The audit fetches NSE reports to verify the largest moves unless cached. `out/ledger_5.csv.gz` and `out/ledger_25.csv.gz` contain daily simulation entries. `out/roundtrips.csv` reconciles the selector's completed trades. All model files use JSON or native tree text. Use trusted local inputs only.
