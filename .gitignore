@@ -1,0 +1,12 @@
+# Raw data, model weights and personal simulation records stay local.
+data/
+paper/
+out/
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+*.joblib
+*.log
+*.zip
+.DS_Store
